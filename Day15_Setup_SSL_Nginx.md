@@ -1,5 +1,10 @@
 # 🔒 Day 15: Setup SSL for Nginx
 
+> **⚠️ Dynamic Environment Warning**
+> Please note that the specific details in this guide (IP addresses, Usernames, Passwords, Directory Names, and Port Numbers) are generated dynamically by the lab environment.
+> * **Always replace** `172.16.238.10` with your current App Server 1 IP.
+> * **Always replace** `/tmp/nautilus.crt` and `/tmp/nautilus.key` with the specific certificate names provided.
+
 ## 📋 Scenario
 The system admins team of **xFusionCorp Industries** needs to deploy a new application on **App Server 1** in Stratos Datacenter. They have specific security requirements to prepare the server for application deployment using HTTPS.
 
